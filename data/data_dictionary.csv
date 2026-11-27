@@ -1,0 +1,8 @@
+column_name,data_type,sample_value_1,sample_value_2,sample_value_3,nullable,description
+session_id,string (object),S0192,S0968,S0625,No,Unique identifier for a customer support conversation session (format S0001-S1000) used to link multi-turn conversation memory.
+turn_id,integer (numeric),9,8,9,No,Sequential 1-based turn index within a conversation session (range 1-10) indicating position in the dialogue history.
+intent,string (categorical),returns,complaint,complaint,No,"Classified customer query intent routed by the chatbot NLU module (one of: account, billing, complaint, product_info, returns, shipping, technical)."
+confidence_score,float (numeric),0.813,0.873,0.679,No,Intent classification and RAG retrieval confidence score produced by the model (range 0.600-0.999); low confidence can trigger clarification or escalation.
+escalated,integer (binary 0/1),0,0,0,No,Binary escalation flag indicating whether the turn triggered handoff to a human support agent (1 = escalated, 0 = resolved/handled by AI).
+satisfaction_score,integer (ordinal 1-5),4,4,4,No,Post-interaction Customer Satisfaction (CSAT) rating on a 1 to 5 Likert scale (1 = Very Dissatisfied, 5 = Very Satisfied).
+response_time_ms,integer (numeric),713,2733,4998,No,End-to-end chatbot response latency in milliseconds covering memory lookup, RAG retrieval, and LLM generation (range 200-5000 ms).

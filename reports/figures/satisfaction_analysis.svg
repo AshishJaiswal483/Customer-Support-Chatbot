@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460">
+    <rect width="900" height="460" fill="#0f172a" rx="12"/>
+    <text x="32" y="36" fill="#f8fafc" font-size="20" font-weight="700" font-family="Segoe UI, sans-serif">Customer Satisfaction (CSAT) Analysis (n = 500)</text>
+    <text x="32" y="58" fill="#94a3b8" font-size="13" font-family="Segoe UI, sans-serif">Left: CSAT Score Distribution (Mean: 3.096) • Right: Mean CSAT by Intent</text>
+    <line x1="55" y1="390" x2="415" y2="390" stroke="#334155" stroke-width="1.5"/>
+    
+      <rect x="70" y="182" width="42" height="208.0" rx="3" fill="#10b981" opacity="0.88"/>
+      <rect x="70" y="170.1818181818182" width="42" height="11.8" rx="3" fill="#f43f5e"/>
+      <text x="91" y="162.1818181818182" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">93</text>
+      <text x="91" y="410" fill="#94a3b8" font-size="13" text-anchor="middle" font-family="Segoe UI, sans-serif">★ 1</text>
+    
+      <rect x="140" y="189.0909090909091" width="42" height="200.9" rx="3" fill="#10b981" opacity="0.88"/>
+      <rect x="140" y="172.54545454545456" width="42" height="16.5" rx="3" fill="#f43f5e"/>
+      <text x="161" y="164.54545454545456" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">92</text>
+      <text x="161" y="410" fill="#94a3b8" font-size="13" text-anchor="middle" font-family="Segoe UI, sans-serif">★ 2</text>
+    
+      <rect x="210" y="179.63636363636363" width="42" height="210.4" rx="3" fill="#10b981" opacity="0.88"/>
+      <rect x="210" y="160.72727272727272" width="42" height="18.9" rx="3" fill="#f43f5e"/>
+      <text x="231" y="152.72727272727272" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">97</text>
+      <text x="231" y="410" fill="#94a3b8" font-size="13" text-anchor="middle" font-family="Segoe UI, sans-serif">★ 3</text>
+    
+      <rect x="280" y="151.27272727272725" width="42" height="238.7" rx="3" fill="#10b981" opacity="0.88"/>
+      <rect x="280" y="129.99999999999997" width="42" height="21.3" rx="3" fill="#f43f5e"/>
+      <text x="301" y="121.99999999999997" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">110</text>
+      <text x="301" y="410" fill="#94a3b8" font-size="13" text-anchor="middle" font-family="Segoe UI, sans-serif">★ 4</text>
+    
+      <rect x="350" y="148.9090909090909" width="42" height="241.1" rx="3" fill="#10b981" opacity="0.88"/>
+      <rect x="350" y="134.72727272727272" width="42" height="14.2" rx="3" fill="#f43f5e"/>
+      <text x="371" y="126.72727272727272" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">108</text>
+      <text x="371" y="410" fill="#94a3b8" font-size="13" text-anchor="middle" font-family="Segoe UI, sans-serif">★ 5</text>
+    
+    <line x1="440" y1="95" x2="440" y2="420" stroke="#334155" stroke-dasharray="4 4"/>
+    
+      <text x="530" y="133" fill="#f8fafc" font-size="12" text-anchor="end" font-family="Segoe UI, sans-serif">account</text>
+      <rect x="542" y="117" width="179.9" height="22" rx="4" fill="#818cf8"/>
+      <text x="727.9356" y="133" fill="#f8fafc" font-size="12" font-family="Segoe UI, sans-serif">3.46 / 5.0</text>
+    
+      <text x="530" y="173" fill="#f8fafc" font-size="12" text-anchor="end" font-family="Segoe UI, sans-serif">complaint</text>
+      <rect x="542" y="157" width="171.4" height="22" rx="4" fill="#818cf8"/>
+      <text x="719.3815999999999" y="173" fill="#f8fafc" font-size="12" font-family="Segoe UI, sans-serif">3.30 / 5.0</text>
+    
+      <text x="530" y="213" fill="#f8fafc" font-size="12" text-anchor="end" font-family="Segoe UI, sans-serif">product_info</text>
+      <rect x="542" y="197" width="163.1" height="22" rx="4" fill="#818cf8"/>
+      <text x="711.124" y="213" fill="#f8fafc" font-size="12" font-family="Segoe UI, sans-serif">3.14 / 5.0</text>
+    
+      <text x="530" y="253" fill="#f8fafc" font-size="12" text-anchor="end" font-family="Segoe UI, sans-serif">returns</text>
+      <rect x="542" y="237" width="162.6" height="22" rx="4" fill="#818cf8"/>
+      <text x="710.604" y="253" fill="#f8fafc" font-size="12" font-family="Segoe UI, sans-serif">3.13 / 5.0</text>
+    
+      <text x="530" y="293" fill="#f8fafc" font-size="12" text-anchor="end" font-family="Segoe UI, sans-serif">shipping</text>
+      <rect x="542" y="277" width="157.6" height="22" rx="4" fill="#818cf8"/>
+      <text x="705.6016" y="293" fill="#f8fafc" font-size="12" font-family="Segoe UI, sans-serif">3.03 / 5.0</text>
+    
+      <text x="530" y="333" fill="#f8fafc" font-size="12" text-anchor="end" font-family="Segoe UI, sans-serif">technical</text>
+      <rect x="542" y="317" width="154.7" height="22" rx="4" fill="#818cf8"/>
+      <text x="702.7" y="333" fill="#f8fafc" font-size="12" font-family="Segoe UI, sans-serif">2.98 / 5.0</text>
+    
+      <text x="530" y="373" fill="#f8fafc" font-size="12" text-anchor="end" font-family="Segoe UI, sans-serif">billing</text>
+      <rect x="542" y="357" width="143.8" height="22" rx="4" fill="#818cf8"/>
+      <text x="691.7644" y="373" fill="#f8fafc" font-size="12" font-family="Segoe UI, sans-serif">2.76 / 5.0</text>
+    
+  </svg>

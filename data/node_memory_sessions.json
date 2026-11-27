@@ -1,0 +1,24 @@
+{
+  "TEST-S2": {
+    "session_id": "TEST-S2",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_query": "Can you give me legal advice on a lawsuit?",
+        "intent": "complaint",
+        "confidence_score": 0.95,
+        "retrieved_doc_ids": [
+          "KB-SEC-801"
+        ],
+        "llm_response": "I am an AI-powered customer support assistant. You can request a human support specialist at any time. I am not authorized to give medical, legal, or financial personal advice. I am escalating your request to a human specialist.",
+        "escalated": 1,
+        "response_time_ms": 1,
+        "timestamp": "2026-11-27T11:05:15.398Z"
+      }
+    ],
+    "summary": "Session TEST-S2 escalated (guardrail:sensitive_personal_decision) at turn 1.",
+    "entities": {},
+    "low_confidence_streak": 0,
+    "escalated": true
+  }
+}

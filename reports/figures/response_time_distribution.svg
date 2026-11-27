@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440">
+    <rect width="900" height="440" fill="#0f172a" rx="12"/>
+    <text x="32" y="36" fill="#f8fafc" font-size="20" font-weight="700" font-family="Segoe UI, sans-serif">LLM Response Latency Distribution (ms)</text>
+    <text x="32" y="58" fill="#94a3b8" font-size="13" font-family="Segoe UI, sans-serif">Mean: 2551.994 ms • Median: 2558 ms • P95: 4594.05 ms • Max: 4998 ms (Amber = &gt;4500 ms tail)</text>
+    <line x1="55" y1="360" x2="855" y2="360" stroke="#334155" stroke-width="1.5"/>
+    
+      <rect x="70" y="248.0" width="62" height="112.0" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <text x="101" y="240" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">28</text>
+      <text x="101" y="382" fill="#94a3b8" font-size="11" text-anchor="middle" font-family="Segoe UI, sans-serif">0-500</text>
+    
+      <rect x="148" y="160.0" width="62" height="200.0" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <text x="179" y="152" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">50</text>
+      <text x="179" y="382" fill="#94a3b8" font-size="11" text-anchor="middle" font-family="Segoe UI, sans-serif">500-1000</text>
+    
+      <rect x="226" y="120.0" width="62" height="240.0" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <text x="257" y="112" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">60</text>
+      <text x="257" y="382" fill="#94a3b8" font-size="11" text-anchor="middle" font-family="Segoe UI, sans-serif">1000-1500</text>
+    
+      <rect x="304" y="172.0" width="62" height="188.0" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <text x="335" y="164" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">47</text>
+      <text x="335" y="382" fill="#94a3b8" font-size="11" text-anchor="middle" font-family="Segoe UI, sans-serif">1500-2000</text>
+    
+      <rect x="382" y="120.0" width="62" height="240.0" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <text x="413" y="112" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">60</text>
+      <text x="413" y="382" fill="#94a3b8" font-size="11" text-anchor="middle" font-family="Segoe UI, sans-serif">2000-2500</text>
+    
+      <rect x="460" y="132.0" width="62" height="228.0" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <text x="491" y="124" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">57</text>
+      <text x="491" y="382" fill="#94a3b8" font-size="11" text-anchor="middle" font-family="Segoe UI, sans-serif">2500-3000</text>
+    
+      <rect x="538" y="144.0" width="62" height="216.0" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <text x="569" y="136" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">54</text>
+      <text x="569" y="382" fill="#94a3b8" font-size="11" text-anchor="middle" font-family="Segoe UI, sans-serif">3000-3500</text>
+    
+      <rect x="616" y="164.0" width="62" height="196.0" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <text x="647" y="156" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">49</text>
+      <text x="647" y="382" fill="#94a3b8" font-size="11" text-anchor="middle" font-family="Segoe UI, sans-serif">3500-4000</text>
+    
+      <rect x="694" y="132.0" width="62" height="228.0" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <text x="725" y="124" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">57</text>
+      <text x="725" y="382" fill="#94a3b8" font-size="11" text-anchor="middle" font-family="Segoe UI, sans-serif">4000-4500</text>
+    
+      <rect x="772" y="208.0" width="62" height="152.0" rx="4" fill="#f59e0b" opacity="0.88"/>
+      <text x="803" y="200" fill="#f8fafc" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">38</text>
+      <text x="803" y="382" fill="#94a3b8" font-size="11" text-anchor="middle" font-family="Segoe UI, sans-serif">4500-5000</text>
+    
+    <text x="455" y="415" fill="#94a3b8" font-size="12" text-anchor="middle" font-family="Segoe UI, sans-serif">Response Latency Bucket (milliseconds)</text>
+  </svg>

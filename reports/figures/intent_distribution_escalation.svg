@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460">
+    <rect width="900" height="460" fill="#0f172a" rx="12"/>
+    <text x="32" y="36" fill="#f8fafc" font-size="20" font-weight="700" font-family="Segoe UI, sans-serif">Intent Distribution &amp; Human Escalation Rate (n = 500)</text>
+    <text x="32" y="58" fill="#94a3b8" font-size="13" font-family="Segoe UI, sans-serif">Total Volume (Blue) vs. Escalated Turns (Coral Red) across 7 Customer Support Intents</text>
+    <rect x="650" y="22" width="12" height="12" rx="2" fill="#38bdf8"/><text x="668" y="33" fill="#94a3b8" font-size="12" font-family="Segoe UI, sans-serif">Total Turns</text>
+    <rect x="760" y="22" width="12" height="12" rx="2" fill="#f43f5e"/><text x="778" y="33" fill="#94a3b8" font-size="12" font-family="Segoe UI, sans-serif">Escalated</text>
+    
+      <text x="108" y="107.85714285714286" fill="#f8fafc" font-size="13" font-family="Segoe UI, sans-serif" text-anchor="end">billing</text>
+      <rect x="120" y="88" width="496.8" height="29.714285714285715" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <rect x="120" y="88" width="40.9" height="29.714285714285715" rx="4" fill="#f43f5e"/>
+      <text x="626.8" y="107.85714285714286" fill="#f8fafc" font-size="12" font-family="Segoe UI, sans-serif">85 turns (17%) • Esc: 7 (8.24%)</text>
+    
+      <text x="108" y="153.57142857142858" fill="#f8fafc" font-size="13" font-family="Segoe UI, sans-serif" text-anchor="end">technical</text>
+      <rect x="120" y="133.71428571428572" width="467.6" height="29.714285714285715" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <rect x="120" y="133.71428571428572" width="17.5" height="29.714285714285715" rx="4" fill="#f43f5e"/>
+      <text x="597.5764705882352" y="153.57142857142858" fill="#f8fafc" font-size="12" font-family="Segoe UI, sans-serif">80 turns (16%) • Esc: 3 (3.75%)</text>
+    
+      <text x="108" y="199.2857142857143" fill="#f8fafc" font-size="13" font-family="Segoe UI, sans-serif" text-anchor="end">product_info</text>
+      <rect x="120" y="179.42857142857144" width="426.7" height="29.714285714285715" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <rect x="120" y="179.42857142857144" width="40.9" height="29.714285714285715" rx="4" fill="#f43f5e"/>
+      <text x="556.6635294117646" y="199.2857142857143" fill="#f8fafc" font-size="12" font-family="Segoe UI, sans-serif">73 turns (14.6%) • Esc: 7 (9.59%)</text>
+    
+      <text x="108" y="245" fill="#f8fafc" font-size="13" font-family="Segoe UI, sans-serif" text-anchor="end">complaint</text>
+      <rect x="120" y="225.14285714285714" width="415.0" height="29.714285714285715" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <rect x="120" y="225.14285714285714" width="29.2" height="29.714285714285715" rx="4" fill="#f43f5e"/>
+      <text x="544.9741176470588" y="245" fill="#f8fafc" font-size="12" font-family="Segoe UI, sans-serif">71 turns (14.2%) • Esc: 5 (7.04%)</text>
+    
+      <text x="108" y="290.7142857142857" fill="#f8fafc" font-size="13" font-family="Segoe UI, sans-serif" text-anchor="end">shipping</text>
+      <rect x="120" y="270.8571428571429" width="379.9" height="29.714285714285715" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <rect x="120" y="270.8571428571429" width="29.2" height="29.714285714285715" rx="4" fill="#f43f5e"/>
+      <text x="509.9058823529411" y="290.7142857142857" fill="#f8fafc" font-size="12" font-family="Segoe UI, sans-serif">65 turns (13%) • Esc: 5 (7.69%)</text>
+    
+      <text x="108" y="336.4285714285714" fill="#f8fafc" font-size="13" font-family="Segoe UI, sans-serif" text-anchor="end">account</text>
+      <rect x="120" y="316.57142857142856" width="368.2" height="29.714285714285715" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <rect x="120" y="316.57142857142856" width="17.5" height="29.714285714285715" rx="4" fill="#f43f5e"/>
+      <text x="498.21647058823527" y="336.4285714285714" fill="#f8fafc" font-size="12" font-family="Segoe UI, sans-serif">63 turns (12.6%) • Esc: 3 (4.76%)</text>
+    
+      <text x="108" y="382.1428571428571" fill="#f8fafc" font-size="13" font-family="Segoe UI, sans-serif" text-anchor="end">returns</text>
+      <rect x="120" y="362.2857142857143" width="368.2" height="29.714285714285715" rx="4" fill="#38bdf8" opacity="0.88"/>
+      <rect x="120" y="362.2857142857143" width="29.2" height="29.714285714285715" rx="4" fill="#f43f5e"/>
+      <text x="498.21647058823527" y="382.1428571428571" fill="#f8fafc" font-size="12" font-family="Segoe UI, sans-serif">63 turns (12.6%) • Esc: 5 (7.94%)</text>
+    
+  </svg>

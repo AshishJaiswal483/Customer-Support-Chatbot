@@ -1,0 +1,203 @@
+{
+  "total_rows": 500,
+  "missing_rows_removed": 0,
+  "invalid_rows_removed": 0,
+  "duplicate_session_turn_pairs": 13,
+  "duplicate_pairs_sample": [
+    "S0826::3",
+    "S0004::3",
+    "S0790::4",
+    "S0811::4",
+    "S0968::8"
+  ],
+  "unique_sessions": 402,
+  "escalation_count": 35,
+  "escalation_rate_pct": 7,
+  "numeric_summary": {
+    "turn_id": {
+      "count": 500,
+      "mean": 5.466,
+      "std": 2.8998,
+      "min": 1,
+      "p25": 3,
+      "median": 5.5,
+      "p75": 8,
+      "p95": 10,
+      "max": 10
+    },
+    "confidence_score": {
+      "count": 500,
+      "mean": 0.794,
+      "std": 0.1173,
+      "min": 0.601,
+      "p25": 0.687,
+      "median": 0.7875,
+      "p75": 0.8942,
+      "p95": 0.979,
+      "max": 0.998
+    },
+    "satisfaction_score": {
+      "count": 500,
+      "mean": 3.096,
+      "std": 1.4152,
+      "min": 1,
+      "p25": 2,
+      "median": 3,
+      "p75": 4,
+      "p95": 5,
+      "max": 5
+    },
+    "response_time_ms": {
+      "count": 500,
+      "mean": 2551.994,
+      "std": 1328.3833,
+      "min": 200,
+      "p25": 1424.75,
+      "median": 2558,
+      "p75": 3719.5,
+      "p95": 4594.05,
+      "max": 4998
+    }
+  },
+  "escalated_vs_non_escalated": {
+    "escalated_avg_confidence": 0.8115,
+    "non_escalated_avg_confidence": 0.7927,
+    "escalated_avg_satisfaction": 3.1143,
+    "non_escalated_avg_satisfaction": 3.0946,
+    "escalated_avg_response_ms": 2565.1,
+    "non_escalated_avg_response_ms": 2551
+  },
+  "correlations": {
+    "confidence_vs_satisfaction": 0.033,
+    "confidence_vs_response_ms": -0.0615,
+    "turn_id_vs_satisfaction": 0.0062,
+    "response_ms_vs_satisfaction": 0.0045
+  },
+  "by_intent": {
+    "account": {
+      "count": 63,
+      "pct": 12.6,
+      "escalated_count": 3,
+      "escalation_rate_pct": 4.76,
+      "avg_confidence": 0.8241,
+      "avg_satisfaction": 3.4603,
+      "avg_response_ms": 2356.5
+    },
+    "billing": {
+      "count": 85,
+      "pct": 17,
+      "escalated_count": 7,
+      "escalation_rate_pct": 8.24,
+      "avg_confidence": 0.8002,
+      "avg_satisfaction": 2.7647,
+      "avg_response_ms": 2467.8
+    },
+    "complaint": {
+      "count": 71,
+      "pct": 14.2,
+      "escalated_count": 5,
+      "escalation_rate_pct": 7.04,
+      "avg_confidence": 0.7732,
+      "avg_satisfaction": 3.2958,
+      "avg_response_ms": 2667.6
+    },
+    "product_info": {
+      "count": 73,
+      "pct": 14.6,
+      "escalated_count": 7,
+      "escalation_rate_pct": 9.59,
+      "avg_confidence": 0.7805,
+      "avg_satisfaction": 3.137,
+      "avg_response_ms": 2614.6
+    },
+    "returns": {
+      "count": 63,
+      "pct": 12.6,
+      "escalated_count": 5,
+      "escalation_rate_pct": 7.94,
+      "avg_confidence": 0.7781,
+      "avg_satisfaction": 3.127,
+      "avg_response_ms": 2810.8
+    },
+    "shipping": {
+      "count": 65,
+      "pct": 13,
+      "escalated_count": 5,
+      "escalation_rate_pct": 7.69,
+      "avg_confidence": 0.8014,
+      "avg_satisfaction": 3.0308,
+      "avg_response_ms": 2355.5
+    },
+    "technical": {
+      "count": 80,
+      "pct": 16,
+      "escalated_count": 3,
+      "escalation_rate_pct": 3.75,
+      "avg_confidence": 0.801,
+      "avg_satisfaction": 2.975,
+      "avg_response_ms": 2591.5
+    }
+  },
+  "by_turn": {
+    "1": {
+      "count": 53,
+      "escalation_rate_pct": 13.21,
+      "avg_satisfaction": 3.2642,
+      "avg_confidence": 0.8135
+    },
+    "2": {
+      "count": 50,
+      "escalation_rate_pct": 6,
+      "avg_satisfaction": 2.88,
+      "avg_confidence": 0.7997
+    },
+    "3": {
+      "count": 54,
+      "escalation_rate_pct": 5.56,
+      "avg_satisfaction": 3.0926,
+      "avg_confidence": 0.7898
+    },
+    "4": {
+      "count": 51,
+      "escalation_rate_pct": 1.96,
+      "avg_satisfaction": 3.2157,
+      "avg_confidence": 0.792
+    },
+    "5": {
+      "count": 42,
+      "escalation_rate_pct": 14.29,
+      "avg_satisfaction": 3.3333,
+      "avg_confidence": 0.7949
+    },
+    "6": {
+      "count": 46,
+      "escalation_rate_pct": 8.7,
+      "avg_satisfaction": 2.9783,
+      "avg_confidence": 0.7832
+    },
+    "7": {
+      "count": 51,
+      "escalation_rate_pct": 3.92,
+      "avg_satisfaction": 2.7255,
+      "avg_confidence": 0.7916
+    },
+    "8": {
+      "count": 52,
+      "escalation_rate_pct": 1.92,
+      "avg_satisfaction": 2.8846,
+      "avg_confidence": 0.7868
+    },
+    "9": {
+      "count": 55,
+      "escalation_rate_pct": 5.45,
+      "avg_satisfaction": 3.2545,
+      "avg_confidence": 0.8065
+    },
+    "10": {
+      "count": 46,
+      "escalation_rate_pct": 10.87,
+      "avg_satisfaction": 3.3696,
+      "avg_confidence": 0.7784
+    }
+  }
+}

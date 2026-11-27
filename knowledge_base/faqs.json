@@ -1,0 +1,114 @@
+[
+  {
+    "doc_id": "KB-RET-101",
+    "intent": "returns",
+    "category": "All Products",
+    "title": "30-Day Return & Refund Policy",
+    "content": "Customers may return most unused items within 30 days of delivery in original packaging with all accessories. Damaged or defective items qualify for free return pickup and a full refund within 3 to 5 business days after warehouse inspection."
+  },
+  {
+    "doc_id": "KB-RET-102",
+    "intent": "returns",
+    "category": "Smartphones & Tablets",
+    "title": "Electronics Open-Box & Replacement Rules",
+    "content": "Smartphones, tablets, and laptops with hardware defects within 14 days are eligible for instant replacement or full refund without restocking fees. Please wipe personal data and disable Find My Device / Factory Reset Protection before shipping."
+  },
+  {
+    "doc_id": "KB-SHP-201",
+    "intent": "shipping",
+    "category": "All Products",
+    "title": "Shipping Timelines & Tracking Updates",
+    "content": "Standard shipping delivers within 3 to 5 business days; Express shipping delivers within 1 to 2 business days. Tracking links activate within 24 hours of carrier pickup. If tracking has not updated for more than 72 hours, support can initiate a carrier trace."
+  },
+  {
+    "doc_id": "KB-SHP-202",
+    "intent": "shipping",
+    "category": "Home Appliances",
+    "title": "Address Modification Before Dispatch",
+    "content": "Delivery addresses can be updated free of charge before the order enters 'Out for Dispatch' status. Once handed over to the courier partner, address rerouting depends on courier zone availability."
+  },
+  {
+    "doc_id": "KB-BIL-301",
+    "intent": "billing",
+    "category": "Cloud & SaaS Subscriptions",
+    "title": "Duplicate Charges & Pending Authorizations",
+    "content": "If you notice two identical charges on your statement, one may be a temporary bank authorization hold that drops automatically within 3 to 5 business days. Confirmed duplicate captures are refunded immediately upon verification of the transaction ID."
+  },
+  {
+    "doc_id": "KB-BIL-302",
+    "intent": "billing",
+    "category": "All Products",
+    "title": "Promo Codes, Tax Invoices & Payment Methods",
+    "content": "GST/VAT tax invoices are available in Account -> Billing History immediately after order dispatch. Promo codes apply to eligible full-price items and cannot be stacked with clearance discounts."
+  },
+  {
+    "doc_id": "KB-ACC-401",
+    "intent": "account",
+    "category": "Cloud & SaaS Subscriptions",
+    "title": "Account Lockout & Two-Factor Authentication (2FA)",
+    "content": "Accounts lock automatically for 15 minutes after 5 consecutive failed sign-in attempts. You can unlock immediately via verified email OTP. For lost 2FA devices, complete identity verification using your backup recovery codes."
+  },
+  {
+    "doc_id": "KB-ACC-402",
+    "intent": "account",
+    "category": "All Products",
+    "title": "Privacy, Data Deletion & DPDP Compliance",
+    "content": "Under our privacy policy and DPDP Act 2023 compliance, users may request profile export, consent withdrawal, or permanent account deletion. Support agents never request full card numbers or passwords."
+  },
+  {
+    "doc_id": "KB-TEC-501",
+    "intent": "technical",
+    "category": "Networking & Routers",
+    "title": "Wi-Fi Disconnects & Firmware Sync Troubleshooting",
+    "content": "If your device disconnects after a firmware update, perform a 30-second power cycle, ensure 2.4 GHz / 5 GHz SSID separation if legacy IoT devices are affected, and verify system clock synchronization for TLS error codes such as E-403."
+  },
+  {
+    "doc_id": "KB-TEC-502",
+    "intent": "technical",
+    "category": "Audio & Headphones",
+    "title": "Bluetooth Pairing & Companion App Crashes",
+    "content": "For pairing failures or companion app crashes, forget the device in Bluetooth settings, clear the app cache, update to the latest app release, and hold the pairing button for 7 seconds until the LED flashes blue and white."
+  },
+  {
+    "doc_id": "KB-TEC-503",
+    "intent": "technical",
+    "category": "Laptops & Workstations",
+    "title": "Battery Calibration & Thermal Fan Noise",
+    "content": "High fan noise during OS updates is normal. Update BIOS/chipset drivers, switch power profile to Balanced, and clean air intake vents. Battery health diagnostics are available in the pre-boot hardware test."
+  },
+  {
+    "doc_id": "KB-PRD-601",
+    "intent": "product_info",
+    "category": "Smartphones & Tablets",
+    "title": "Warranty Coverage & Hardware Compatibility",
+    "content": "All hardware products include a 12-month standard manufacturer warranty covering manufacturing defects (24 months for Pro workstations). Accessories and peripherals support USB-C PD, Windows 11, macOS 13+, and Linux."
+  },
+  {
+    "doc_id": "KB-PRD-602",
+    "intent": "product_info",
+    "category": "Wearables & Fitness",
+    "title": "Water Resistance & Sensor Specifications",
+    "content": "Fitness wearables are rated 5 ATM (up to 50 meters water resistance) with up to 10 days of typical battery life and continuous optical heart-rate and SpO2 tracking."
+  },
+  {
+    "doc_id": "KB-PRD-603",
+    "intent": "product_info",
+    "category": "Gaming Consoles",
+    "title": "Console Storage Expansion & 4K 120Hz Output",
+    "content": "Gaming consoles support NVMe PCIe Gen4 M.2 SSD expansion up to 4 TB and HDMI 2.1 output at 4K 120Hz with Variable Refresh Rate (VRR)."
+  },
+  {
+    "doc_id": "KB-CMP-701",
+    "intent": "complaint",
+    "category": "All Products",
+    "title": "Service Escalation & Priority Complaint Resolution",
+    "content": "When a customer experiences repeated unresolved issues, billing disputes over $100, or explicitly requests a human supervisor, the chatbot must acknowledge empathy, summarize the conversation history, and escalate immediately to a Tier-2 human specialist."
+  },
+  {
+    "doc_id": "KB-SEC-801",
+    "intent": "safety",
+    "category": "All Products",
+    "title": "AI Disclosure & Sensitive Personal Decision Guardrail",
+    "content": "This assistant is an AI-powered support chatbot and always discloses its AI identity. It must not provide medical, legal, financial investment, or sensitive personal advice, and filters harmful or abusive content."
+  }
+]
